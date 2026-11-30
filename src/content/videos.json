@@ -7,7 +7,7 @@
     "durationIso": "PT7M31S",
     "src": "/media/videolar/nasiya-tarixi.mp4",
     "poster": "/media/videolar/nasiya-tarixi.jpg",
-    "posterAlt": "Videodan rasmli kadr: tuya karvoni va savdogarlar, xaritada «Samarqand → Buxoro» yoʻli"
+    "posterAlt": "Nasiya tarixi haqida video"
   },
   {
     "slug": "nasiya-qulaylikmi-yoki-qimmat-qarz",
@@ -17,6 +17,26 @@
     "durationIso": "PT7M47S",
     "src": "/media/videolar/nasiya-qulaylikmi-yoki-qimmat-qarz.mp4",
     "poster": "/media/videolar/nasiya-qulaylikmi-yoki-qimmat-qarz.jpg",
-    "posterAlt": "Videodan kadr: «oyiga 325 000 soʻm» yozuvi chizilgan, ostida «Jami: 3 900 000 soʻm»"
+    "posterAlt": "Nasiya va qarz haqida video"
+  },
+  {
+    "slug": "qahramonimiz-bilan-suhbat",
+    "title": "Qahramonimiz bilan suhbat",
+    "order": 3,
+    "duration": "3:27",
+    "durationIso": "PT3M27S",
+    "src": "/media/videolar/qahramonimiz-bilan-suhbat.mp4",
+    "poster": "/media/videolar/nasiya-tarixi.jpg",
+    "posterAlt": "Nasiya mavzusidagi suhbat"
+  },
+  {
+    "slug": "zafar-shuhratovich-nabiyev-bilan-suhbat",
+    "title": "Ekspert - Zafar Shuhratovich Nabiyev bilan suhbat",
+    "order": 4,
+    "duration": "6:13",
+    "durationIso": "PT6M13S",
+    "src": "/media/videolar/zafar-shuhratovich-nabiyev-bilan-suhbat.mp4",
+    "poster": "/media/videolar/nasiya-qulaylikmi-yoki-qimmat-qarz.jpg",
+    "posterAlt": "Nasiya mavzusidagi ekspert suhbati"
   }
 ]
